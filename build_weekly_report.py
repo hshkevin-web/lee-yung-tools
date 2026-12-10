@@ -94,6 +94,7 @@ pledge_info = "成數 2.9%（目標 &lt;40%）· 遠低於警戒線 · 維持率
 HTML = f'''<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
+<meta name="robots" content="noindex,nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>投資週報 {year} 第{week}週 · 小K書房</title>
